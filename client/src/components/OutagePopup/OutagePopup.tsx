@@ -79,6 +79,7 @@ const OutagePopup = () => {
       open={open}
       onClose={handleDismiss}
       aria-labelledby={OUTAGE_POPUP_HEADING_ID}
+      scroll="paper"
       transitionDuration={MOTION_MS}
       TransitionProps={{
         easing: { enter: 'ease-out', exit: 'ease-out' }
