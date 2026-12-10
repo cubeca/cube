@@ -1,4 +1,5 @@
 import { Stack } from '@mui/material';
+import OutagePopup from 'components/OutagePopup';
 import Footer from 'components/layout/Footer';
 import AccessibilityPanel from './components/AccessibilityPanel';
 import CenterColumnPanel from './components/CenterColumnPanel';
@@ -12,17 +13,18 @@ import TagOfTheWeek from '../Search/components/TagOfTheWeek';
 const About = () => {
   useDocumentTitle('Home');
   return (
-  <Stack>
-    <HeroPanel />
-    <TagOfTheWeek />
-    <CenterColumnPanel />
-    <VirtualExperiencesPanel />
-    <AccessibilityPanel />
-    <LanguagesPanel />
-    <DigitalNeighboursPanel />
-    <Footer />
-  </Stack>
- );
+    <Stack>
+      <OutagePopup />
+      <HeroPanel />
+      <TagOfTheWeek />
+      <CenterColumnPanel />
+      <VirtualExperiencesPanel />
+      <AccessibilityPanel />
+      <LanguagesPanel />
+      <DigitalNeighboursPanel />
+      <Footer />
+    </Stack>
+  );
 };
 
 export default About;
