@@ -26,9 +26,9 @@ export const Wrapper = styled(MuiDialog)`
     width: calc(100% - 32px);
     max-width: 600px;
     margin: 16px;
-    background-color: ${(props) => props.theme.palette.primary.main};
+    background-color: ${(props) => props.theme.palette.background.paper};
     background-image: none;
-    color: ${(props) => props.theme.palette.background.default};
+    color: ${(props) => props.theme.palette.text.primary};
   }
 
   @media (prefers-reduced-motion: no-preference) {
@@ -43,10 +43,10 @@ export const Close = styled(IconButton)`
   right: 8px;
   top: 8px;
   z-index: 1;
-  color: ${(props) => props.theme.palette.background.default};
+  color: ${(props) => props.theme.palette.text.primary};
 
   &:focus-visible {
-    outline: 2px solid ${(props) => props.theme.palette.background.default};
+    outline: 2px solid ${(props) => props.theme.palette.primary.main};
     outline-offset: 2px;
   }
 `;
@@ -62,7 +62,7 @@ export const Body = styled(Box)`
 export const Message = styled(Typography)`
   && {
     margin: 0 40px 24px 0;
-    color: ${(props) => props.theme.palette.background.default};
+    color: ${(props) => props.theme.palette.text.primary};
     font-family: ${(props) => props.theme.typography.fontFamily};
     font-size: 1.125rem;
     font-weight: 400;
@@ -74,8 +74,12 @@ export const SignupFrame = styled('iframe')`
   display: block;
   width: 100%;
   max-width: 540px;
-  height: 305px;
+  height: 420px;
   margin-left: auto;
   margin-right: auto;
   border: 0;
+
+  ${(props) => props.theme.breakpoints.up('sm')} {
+    height: 320px;
+  }
 `;
